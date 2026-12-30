@@ -1,0 +1,19 @@
+﻿# V15.305 | 30.12.2026
+New launcher: it installs and updates the mods for you.
+The big packs are split into smaller ones, so future updates download faster.
+# V15.302 | 29.12.2026
+New diseases: salmonella, trichinosis and cholera. Beware of raw meat and dirty water.
+New medicine: antiparasitic pills for trichinosis.
+Salmonella and cholera are treated with antibiotics. The disease does not go away on its own.
+# V15.299 | 29.12.2026
+The mod is split into four packs, so updates are smaller.
+Clothes get dirty 70% slower.
+# V15.298 | 29.12.2026
+Military bases have an alarm: when a mech spots you, a siren sounds and zombies come running.
+A patrol drone appears above the base.
+# V15.278 | 29.12.2026
+New motorcycles: Electra Glide Police and RS Gold.
+# V15.273 | 28.12.2026
+New aircraft: Jetson.
+# V15.250 | 28.12.2026
+Vehicles spawn in random colours, military ones in army colours.
