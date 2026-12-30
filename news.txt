@@ -1,3 +1,6 @@
+# V15.340 | 31.12.2026
+Fixed: rented houses now show their door and the name of the tenant to every player.
+Fixed: base sirens can be heard by all players.
 # V15.339 | 30.12.2026
 Zombie virus: a wound from a zombie can infect you. Your skin cracks and new wounds open. Treat it with antibiotics.
 Z-29 serum: collect zombie blood with a syringe and craft a cure for every disease.
