@@ -1,4 +1,15 @@
-﻿# V15.305 | 30.12.2026
+# V15.339 | 30.12.2026
+Zombie virus: a wound from a zombie can infect you. Your skin cracks and new wounds open. Treat it with antibiotics.
+Z-29 serum: collect zombie blood with a syringe and craft a cure for every disease.
+New diseases: Kuru, fish parasites, dysentery and mutagenic contamination. Isopropyl alcohol is now poisonous.
+23 houses for rent in the Community Center, 7 days each. Rent them on Discord.
+Irrigation Tank: it waters the gardens in your base.
+Soap can be crafted from fat. New sections in the crafting menu.
+New vehicle: Box Van. Speed, health and storage of many vehicles changed.
+Vehicles have new spawn places and are often missing parts.
+Night vision goggles stay clear down to 3% battery.
+Fixed: missing textures on window frames.
+# V15.305 | 30.12.2026
 New launcher: it installs and updates the mods for you.
 The big packs are split into smaller ones, so future updates download faster.
 # V15.302 | 29.12.2026
