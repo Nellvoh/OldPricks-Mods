@@ -1,0 +1,21 @@
+OldPricks Mods - terms of use
+
+Copyright (c) 2026 OldPricks. All rights reserved.
+
+You may download these files and use them only to play on the
+OldPricks SCUM server or in your own single player game.
+
+Without written permission you may not:
+- use these files on any other server,
+- re-upload, share or sell them,
+- modify them or use parts of them in other mods.
+
+Third-party content: some 3D models were made by other authors and
+stay under their own licences. They are listed in 3DArtists.txt,
+which is installed together with the mods. These terms do not limit
+the rights given by those licences.
+
+SCUM and its original content belong to their respective owners.
+This is an unofficial fan project, not affiliated with them.
+
+The files are provided "as is", without any warranty.
