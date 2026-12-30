@@ -1,0 +1,4 @@
+# makes OldPricks_Launcher.exe with the compiler that is part of Windows
+$ErrorActionPreference = 'Stop'; $d = $PSScriptRoot; New-Item -ItemType Directory -Force "$d\OldPricks_Launcher" | Out-Null
+& "$env:WINDIR\Microsoft.NET\Framework64\v4.0.30319\csc.exe" /nologo /codepage:65001 /optimize /target:winexe "/win32manifest:$d\app.manifest" "/win32icon:$d\app.ico" "/out:$d\OldPricks_Launcher\OldPricks_Launcher.exe" "/resource:$d\assets\logo.png,logo.png" "/resource:$d\assets\discord.png,discord.png" "/resource:$d\assets\news.txt,news.txt" "/resource:$d\assets\server.txt,server.txt" /r:System.dll,System.Core.dll,System.Drawing.dll,System.Windows.Forms.dll "$d\Launcher.cs" "$d\Updater.cs"
+if ($LASTEXITCODE) { throw 'build failed' }
