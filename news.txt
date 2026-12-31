@@ -1,3 +1,10 @@
+# V15.353 | 31.12.2026
+New: vehicle insurance. Buy a 14-day contract for your model from the mechanic at the Community Center (B4), then take the driver seat of your locked vehicle with the contract on you.
+Lost an insured vehicle? Craft a Vehicle Recovery Beacon and a dropship brings you a new one.
+Selling the vehicle or a new owner ends the policy. The end date is shown in the vehicle description.
+Fixed: cooked and grilled food no longer makes you sick. Raw meat still does, and human and mutant meat stays dangerous even when cooked.
+Cash stacks up to 100,000.
+Better engine sound of the Dart GTS.
 # V15.341 | 31.12.2026
 Parts of our vehicles and antiparasitic pills can now appear in the world loot.
 # V15.340 | 31.12.2026
